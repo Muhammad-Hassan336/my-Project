@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Section</title>
+  <style>
+    .card-section {
+      padding: 80px 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #1a1a2e;
+      color: white;
+      min-height: 200vh;
+      overflow-x: hidden;
+    }
+    .card-section .page-width {
+      max-width: 1440px;
+      padding: 0 80px;
+      margin: 0 auto;
+    }
+    .card-section .main-section {
+      display: flex;
+      width: 100%;
+      gap: 100px;
+      align-items: flex-start;
+      margin: 0 auto;
+    }
+    .card-section .left-content {
+      width: 50%;
+      position: sticky;
+      top: 100px;
+    }
+    .card-section .main-heading {
+      font-size: 45px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 0;
+      letter-spacing: -0.02em;
+    }
+    .card-section .gradient-text {
+      background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      margin-top: 8px;
+    }
+    .card-section .right-content {
+      width: 50%;
+      position: relative;
+      height: 150vh;
+    }
+    .card-section .cards-container {
+      position: sticky;
+      top: 100px;
+      width: 100%;
+      height: 400px;
+    }
+    .card-section .card {
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(255, 255, 255, 0.05) 100%
+      );
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 24px;
+      padding: 40px;
+      position: absolute;
+      width: 80%;
+      min-height: 320px;
+      overflow: hidden;
+      transition: all 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+      transform-origin: center bottom;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+    .card-section .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(0, 212, 255, 0.6) 50%,
+        transparent 100%
+      );
+      border-radius: 24px 24px 0 0;
+    }
+    .card-section .card:hover {
+      border-color: rgba(0, 212, 255, 0.4);
+      box-shadow: 0 20px 60px rgba(0, 212, 255, 0.15);
+      transform: translateY(-5px) !important;
+    }
+    .card-section .card-1 {
+      z-index: 1;
+      bottom: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(0, 212, 255, 0.15) 0%,
+        rgba(0, 153, 204, 0.1) 100%
+      );
+    }
+    .card-section .card-2 {
+      z-index: 2;
+      bottom: -50px;
+      left: 40px;
+      transform: translateY(100%);
+      opacity: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.12) 0%,
+        rgba(255, 255, 255, 0.08) 100%
+      );
+    }
+    .card-section .card-3 {
+      z-index: 3;
+      bottom: -85px;
+      left: 70px;
+      transform: translateY(100%);
+      opacity: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.08) 0%,
+        rgba(255, 255, 255, 0.04) 100%
+      );
+    }
+    .card-section .card-2.animate {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .card-section .card-3.animate {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .card-section .card-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 20px 0 24px 0;
+      color: white;
+      line-height: 1.3;
+    }
+    .card-section .card-description {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 400;
+    }
+    .card-section .card-icon {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+      box-shadow: 0 8px 24px rgba(0, 212, 255, 0.3);
+    }
+    .card-section .card-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: white;
+      stroke-width: 2.5;
+      fill: none;
+    }
+    .card-section .floating-dot {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: rgba(0, 212, 255, 0.7);
+      border-radius: 50%;
+      animation: float 4s ease-in-out infinite;
+    }
+    .card-section .dot-1 {
+      top: 20%;
+      left: 0;
+      animation-delay: 0s;
+    }
+    .card-section .dot-2 {
+      top: 50%;
+      left: 15px;
+      animation-delay: 1.3s;
+    }
+    .card-section .dot-3 {
+      top: 80%;
+      left: 0;
+      animation-delay: 2.6s;
+    }
+    @keyframes float {
+      0%,
+      100% {
+        transform: translateY(0px) scale(1);
+        opacity: 0.7;
+      }
+      50% {
+        transform: translateY(-15px) scale(1.2);
+        opacity: 1;
+      }
+    }
+    .card-section .line {
+      position: absolute;
+      width: 2px;
+      height: 30%;
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 212, 255, 0) 0%,
+        rgba(0, 212, 255, 0.5) 50%,
+        rgba(0, 212, 255, 0) 100%
+      );
+      animation: pulse 3s ease-in-out infinite;
+    }
+    .card-section .line-1 {
+      left: 0;
+      top: 0;
+      animation-delay: 0s;
+    }
+    .card-section .line-2 {
+      left: 15px;
+      top: 35%;
+      animation-delay: 1s;
+    }
+    .card-section .line-3 {
+      left: 0;
+      top: 70%;
+      animation-delay: 2s;
+    }
+    @keyframes pulse {
+      0%,
+      100% {
+        opacity: 0.3;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+    @media (max-width: 1024px) {
+      .card-section .main-section {
+        flex-direction: column;
+        gap: 60px;
+        padding: 80px 30px;
+      }
+      .card-section .left-content {
+        position: relative;
+        top: auto;
+      }
+      .card-section .main-heading {
+        font-size: 2.5rem;
+      }
+      .card-section .right-content {
+        width: 100%;
+        height: 120vh;
+      }
+    }
+    @media (max-width: 768px) {
+      .card-section .main-section {
+        padding: 60px 20px;
+      }
+      .card-section .main-heading {
+        font-size: 2rem;
+      }
+      .card-section .card {
+        padding: 30px;
+        min-height: 280px;
+      }
+      .card-section .card-title {
+        font-size: 1.4rem;
+      }
+      .card-section .card-description {
+        font-size: 1rem;
+      }
+    }
+ 
+  </style>
+</head>
+<body>
+  <section class="card-section">
+    <div class="page-width">
+      <div class="main-section">
+        <div class="left-content">
+          <div class="main-heading">
+            Our delivery model is designed to accelerate your AI initiatives.
+            <span class="gradient-text">Launch 10x faster.</span>
+          </div>
+        </div>
+        <div class="right-content">
+          <div class="cards-container">
+            <div class="card card-1">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"/>
+                  <polyline points="9,12 11,14 16,9"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                Kick off AI projects in weeks, not months.
+              </div>
+              <div class="card-description">
+                With 4,000+ experts on staff, we assemble specialized AI teams in as few as 2 weeks. Launch fast. Outpace competitors. Drive business impact now, not months from now.
+              </div>
+            </div>
+            <div class="card card-2">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                Deploy specialized engineers or full AI teams.
+              </div>
+              <div class="card-description">
+                We provide vetted senior tech talent matched to your exact AI needs. Our nearshore developers work your hours and have years of experience collaborating with US teams.
+              </div>
+            </div>
+            <div class="card card-3">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="20,6 9,17 4,12"/>
+                  <circle cx="12" cy="12" r="10"/>
+                </svg>
+              </div>
+              <div class="card-title">
+                Streamline execution with dedicated delivery managers.
+              </div>
+              <div class="card-description">
+                You can count on our delivery managers to drive AI projects forward. Our teams take ownership of timelines and deliverables to maximize momentum and prevent delays.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const card1 = document.querySelector('.card-1');
+      const card2 = document.querySelector('.card-2');
+      const card3 = document.querySelector('.card-3');
+      const cardsContainer = document.querySelector('.cards-container');
+      const rightContent = document.querySelector('.right-content');
+      
+      let isAnimating = false;
+      let scrollTimeout;
+
+      function handleScroll() {
+        if (isAnimating) return;
+        
+        const scrollY = window.scrollY;
+        
+        // Trigger card 2 animation after just 1px of scroll
+        if (scrollY >= 1) {
+          card2.classList.add('animate');
+        } else {
+          card2.classList.remove('animate');
+        }
+        
+        // Trigger card 3 animation after a bit more scroll
+        if (scrollY >= 100) {
+          card3.classList.add('animate');
+        } else {
+          card3.classList.remove('animate');
+        }
+      }
+
+      // Removed mouse interaction functions (mouseenter, mouseleave, mousemove)
+
+      // Smooth scroll behavior
+      let ticking = false;
+      function requestTick() {
+        if (!ticking) {
+          requestAnimationFrame(handleScroll);
+          ticking = true;
+          setTimeout(() => { ticking = false; }, 16);
+        }
+      }
+
+      // Initialize
+      window.addEventListener('scroll', requestTick, { passive: true });
+      handleScroll(); // Initial check
+
+      // Intersection Observer for better performance
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            window.addEventListener('scroll', requestTick, { passive: true });
+          } else {
+            window.removeEventListener('scroll', requestTick);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      observer.observe(rightContent);
+    });
+  </script>
+
+
+</body>
+</html>

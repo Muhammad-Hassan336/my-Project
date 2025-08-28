@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Navbar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="header">
+      <div class="navbar">
+        <div class="page-width">
+          <div class="navbar-sec">
+            <div class="logo">
+              <img class="logo-img" src="images/logo.svg" alt="Logo" />
+            </div>
+            <div class="nav-links">
+              <a class="a-link" href="#home">About Us</a>
+              <a class="a-link" href="#about">Types of Fostering</a>
+              <a class="a-link" href="#services">Support & Training</a>
+              <a class="a-link" href="#portfolio">Success Stories</a>
+              <a class="a-link" href="#contact">Contact Us</a>
+            </div>
+            <div class="nav-button">
+              <a class="a-button" href="">Get Started</a>
+            </div>
+            <div class="toggle-menu">☰</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mobile-menu">
+      <button class="close-button">&times;</button>
+      <a class="a-link" href="#home">About Us</a>
+      <a class="a-link" href="#about">Types of Fostering</a>
+      <a class="a-link" href="#services">Support & Training</a>
+      <a class="a-link" href="#portfolio">Success Stories</a>
+      <a class="a-link" href="#contact">Contact Us</a>
+    </div>
+
+    <script>
+      const toggleMenu = document.querySelector(".toggle-menu");
+      const mobileMenu = document.querySelector(".mobile-menu");
+      const closeButton = document.querySelector(".close-button");
+
+      toggleMenu.addEventListener("click", () => {
+        mobileMenu.classList.add("active");
+      });
+
+      closeButton.addEventListener("click", () => {
+        mobileMenu.classList.remove("active");
+      });
+    </script>
+
+    <!-- hero section Started -->
+
+    <section class="hero-sec">
+      <div class="page-width">
+        <div class="left-right">
+          <div class="left">
+            <div class="left-main">
+              <div class="line-title">
+                <div class="line"></div>
+                <div class="title">Be the Start of Their Story</div>
+              </div>
+              <div class="heading">
+                They’ll Never Forget the Difference You Made.
+              </div>
+              <div class="description">
+                One decision can rewrite a child’s story — and your own.
+              </div>
+                                      <a class="btn-find-out" href="">Join Our Family of Carers</a>
+
+            </div>
+          </div>
+          <!-- right sec -->
+          <div class="right">
+            <img class="r-img-1" src="images/hero-bg-s.svg" alt="" />
+            <img class="right-img" src="images/hero-bg.svg" alt="" />
+          </div>
+        </div>
+        <div class="img-div">
+        </div>
+    </div>
+    <img class="shap-img" src="images/shape.svg" alt="">
+    <img class="shap-img2" src="images/shape2.svg" alt="">
+    </section>
+
+    <!-- the reason section -->
+
+    <section class="the-reason">
+        <div class="page-width">
+            <div class="main-wrapper-the-reason">
+                <div class="left-sideimages">
+                    <img class="bg-image-yellow" src="images/Mask Group (2).png" alt="">
+                    <img class="couple-of-three-img" src="images/Group 14552.png" alt="">
+                    <img class="couple-img-mob" src="images/image (32).png" alt="">
+                </div>
+                <div class="right-side-text">
+                    <div class="sub-title">Welcome to Thrive Foster Care</div>
+                    <div class="title">Be the Reason They Believe Again</div>
+                    <div class="description">Every child deserves a safe, loving home. Fostering can be the turning
+                        point in a child’s life — and the most meaningful thing you’ll ever do. At Thrive, we’re a
+                        small, people-first agency that supports you like family — every step of the way.</div>
+                    <div class="mainblock-with-svg">
+                        <img class="block-svg" src="images/icon (7).svg" alt="">
+                        <div class="main-block-text">
+                            <div class="block-title">Make a Difference That Matters</div>
+                            <div class="block-desc">Every bedtime story, every meal, every hug — it all adds up to real
+                                impact.</div>
+                        </div>
+                    </div>
+                    <a class="join-our-family" href="">Join Our Family of Carers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- fourty-years-exp section -->
+     
+    <section class="fourty-years-exp">
+        <div class="page-width">
+            <div class="main-wrapper-fourty-years">
+                <div class="main-block-fourty">
+                    <div class="subtitle">100%</div>
+                    <div class="title">Carer Satisfaction</div>
+                    <div class="description">All of our foster carers would recommend us to friends and family. </div>
+                </div>
+                <div class="main-block-fourty">
+                    <div class="subtitle">40 Years</div>
+                    <div class="title">Combined Experience</div>
+                    <div class="description">Our team brings 40+ years of experience in fostering and social care.</div>
+                </div>
+                <div class="main-block-fourty">
+                    <div class="subtitle">100%</div>
+                    <div class="title">Carer Retention</div>
+                    <div class="description">Carers who join Thrive stay with us for the journey.</div>
+                </div>
+                <div class="main-block-fourty">
+                    <div class="subtitle">4 Weeks</div>
+                    <div class="title">Quick Placements</div>
+                    <div class="description">New carers are matched with their first placement within 4 weeks.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+
+        <!-- can-i-fooster section -->
+    <section class="can-i-fooster">
+        <div class="page-width">
+            <div class="main-wrapper-can-i-fooster">
+                <div class="right-text-block">
+                    <div class="subtitle">Can I Foster?</div>
+                    <div class="title">Can I Become a Foster Carer?</div>
+                    <div class="description">You don’t need to be perfect — just patient, kind, and committed. If you
+                        meet the simple criteria below, you already meet our initial requirements and could be on your
+                        way to changing a child’s life.</div>
+                    <div class="main-block-tick-text">
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Over 21 years old</div>
+                        </div>
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Have a spare room</div>
+                        </div>
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Legal right to live and work in the UK</div>
+                        </div>
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Full-time or part-time availability</div>
+                        </div>
+                    </div>
+                    <a class="btn-find-out" href="">Find Out More</a>
+                </div>
+                <div class="left-img-block">
+                    <img class="left-svg" src="images/mission-style1-img-1.jpeg.png" alt="">
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- why-choose-us -->
+    <section class="why-choose-us">
+        <div class="page-width">
+            <div class="main-wrapper-wy-choose-us">
+                <div class="subtitle">Why Choose Us?</div>
+                <div class="title">Why Foster With Us?</div>
+                <div class="main-blocks-swipper-why-choose">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide block-choose">
+                                <div class="mainboth-svg">
+                                    <img class="svg-first" src="images/image (33).png" alt="">
+                                    <img class="svg-position" src="images/Group 14557.svg" alt="">
+                                </div>
+                                <div class="block-title">Generous Allowances</div>
+                                <div class="block-desc">Get Rewarded for Making a Difference – £26K/Year as a Foster
+                                    Carer</div>
+                            </div>
+                            <div class="swiper-slide block-choose">
+                                <div class="mainboth-svg">
+                                    <img class="svg-first" src="images/image (33).png" alt="">
+                                    <img class="svg-position" src="images/Group 14557.svg" alt="">
+                                </div>
+                                <div class="block-title">Expert Training & Development</div>
+                                <div class="block-desc">Be fully prepared with all the tools and knowledge you need to
+                                    succeed.</div>
+                            </div>
+                            <div class="swiper-slide block-choose">
+                                <div class="mainboth-svg">
+                                    <img class="svg-first" src="images/image (33).png" alt="">
+                                    <img class="svg-position" src="images/Group 14557.svg" alt="">
+                                </div>
+                                <div class="block-title">Always-On
+                                    Support</div>
+                                <div class="block-desc">Day or night, we’re here to guide and support you — whenever you
+                                    need us.</div>
+                            </div>
+                            <div class="swiper-slide block-choose">
+                                <div class="mainboth-svg">
+                                    <img class="svg-first" src="images/image (33).png" alt="">
+                                    <img class="svg-position" src="images/Group 14557.svg" alt="">
+                                </div>
+                                <div class="block-title">A Family of Carers</div>
+                                <div class="block-desc">You're never alone. Connect with other carers and share the
+                                    journey together.</div>
+                            </div>
+                            <div class="swiper-slide block-choose">
+                                <div class="mainboth-svg">
+                                    <img class="svg-first" src="images/image (33).png" alt="">
+                                    <img class="svg-position" src="images/Group 14557.svg" alt="">
+                                </div>
+                                <div class="block-title">Generous Allowances</div>
+                                <div class="block-desc">Get Rewarded for Making a Difference – £26K/Year as a Foster
+                                    Carer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a class="btn-why-choose" href="">Join Our Family of Carers</a>
+            </div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            speed: 1000,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+            },
+            breakpoints: {
+                0: {
+                    slidesPerView: 1.23,
+                    spaceBetween: 15,
+                    centeredSlides: false,
+                    autoplay: false,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                    autoplay: false,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 20,
+                },
+            },
+        });
+    </script>
+
+
+
+    <!-- the process -->
+    <section class="the-process">
+        <div class="page-width">
+            <div class="main-wrapper-the-process">
+                <img class="hand-svg-top" src="images/project shape1 1.png" alt="">
+                <div class="subtitle">The Process</div>
+                <div class="title">Your Fostering Journey</div>
+                <div class="main-blocks-why-choose">
+                    <div class="swiper myySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="num">01</div>
+                                <img class="first-img" src="images/img2i.svg" alt="">
+                                <div class="title-block">Get in Touch</div>
+                                <img class="last-svg-block" src="images/process-arrow1-1.svg fill.svg" alt="">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="last-svg-block-top" src="images/process-arrow1-1.svg fill.svg" alt="">
+                                                                <div class="num">01</div>
+                                <img class="first-img" src="images/img2i.svg" alt="">
+                                <div class="title-block">Get in Touch</div>
+                            </div>
+                            <div class="swiper-slide">
+                                                                <div class="num">01</div>
+                                <img class="first-img" src="images/img2i.svg" alt="">
+                                <div class="title-block">Get in Touch</div>
+                                <img class="last-svg-block" src="images/process-arrow1-1.svg fill.svg" alt="">
+                            </div>
+                            <div class="swiper-slide">
+                                <img class="last-svg-block-top-none" src="images/process-arrow1-1.svg fill.svg" alt="">
+                                                                <div class="num">01</div>
+                                <img class="first-img" src="images/img2i.svg" alt="">
+                                <div class="title-block">Get in Touch</div>
+                            </div>
+                            <div class="swiper-slide">
+                                                                <div class="num">01</div>
+                                <img class="first-img" src="images/img2i.svg" alt="">
+                                <div class="title-block">Get in Touch</div>
+                                <img class="last-svg-block" src="images/process-arrow1-1.svg fill.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".myySwiper", {
+            loop: true,
+            speed: 1000,
+            breakpoints: {
+                0: {
+                    slidesPerView: 1.23,
+                    spaceBetween: 15,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 32,
+                },
+            },
+        });
+    </script>
+
+    <!-- stories swiper section Started -->
+
+     <section class="patient-reviews-new">
+        <div class="page-width">
+            <div class="reviews-container">
+                <div class="main-heading">Our Foster Carers’ Stories
+                </div>
+
+                <div class="button-position-third">
+                    <div class="reviews-slider">
+                        <div class="swiper happyPatientSwiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="patient-card">
+                                        <div class="overlay">
+                                            <img class="main-img" src="images/f5.png" alt="Patient 1" />
+                                            <img  class="play-button video-play-button" src="images/Frame.svg" alt="Play Video" />
+                                            <button class="arrow-btn " >
+                                                <div class="main-text-overlay">
+                                                    <img class="svg-video-name" src="images/.png" alt="">
+                                                    <!-- <div class="title-video">“Raheela</div> -->
+                                                    <div class="name-desc-video">The support here is consistent and personal. You’re not left to figure things out on your own. Transferring was the best decision I’ve made as a carer.</div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <video class="patient-video" controls>
+                                            <source src="images/Anne_ Dental Implants.mp4" type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
+                                    </div>
+                                    <p class="patient-name"></p>
+                                </div>
+                                <!-- 2 -->
+                                 <div class="swiper-slide">
+                                    <div class="patient-card">
+                                        <div class="overlay">
+                                            <img class="main-img" src="images/f5.png" alt="Patient 1" />
+                                            <img  class="play-button video-play-button" src="images/Frame.svg" alt="Play Video" />
+                                            <button class="arrow-btn " >
+                                                <div class="main-text-overlay">
+                                                    <img class="svg-video-name" src="images/.png" alt="">
+                                                    <!-- <div class="title-video">“Raheela</div> -->
+                                                    <div class="name-desc-video">The support here is consistent and personal. You’re not left to figure things out on your own. Transferring was the best decision I’ve made as a carer.</div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <video class="patient-video" controls>
+                                            <source src="images/Anne_ Dental Implants.mp4" type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
+                                    </div>
+                                    <p class="patient-name"></p>
+                                </div>
+                                <!-- 3 -->
+                                 <div class="swiper-slide">
+                                    <div class="patient-card">
+                                        <div class="overlay">
+                                            <img class="main-img" src="images/f5.png" alt="Patient 1" />
+                                            <img  class="play-button video-play-button" src="images/Frame.svg" alt="Play Video" />
+                                            <button class="arrow-btn " >
+                                                <div class="main-text-overlay">
+                                                    <img class="svg-video-name" src="images/.png" alt="">
+                                                    <!-- <div class="title-video">“Raheela</div> -->
+                                                    <div class="name-desc-video">The support here is consistent and personal. You’re not left to figure things out on your own. Transferring was the best decision I’ve made as a carer..</div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <video class="patient-video" controls>
+                                            <source src="images/Anne_ Dental Implants.mp4" type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
+                                    </div>
+                                    <p class="patient-name"></p>
+                                </div>
+                                <!-- 4 -->
+                                 <div class="swiper-slide">
+                                    <div class="patient-card">
+                                        <div class="overlay">
+                                            <img class="main-img" src="images/f5.png" alt="Patient 1" />
+                                            <img  class="play-button video-play-button" src="images/Frame.svg" alt="Play Video" />
+                                            <button class="arrow-btn " >
+                                                <div class="main-text-overlay">
+                                                    <img class="svg-video-name" src="images/.png" alt="">
+                                                    <!-- <div class="title-video">“Raheela</div> -->
+                                                    <div class="name-desc-video">I was nervous about moving after being with another agency for years, but from day one, Thrive made me feel seen and supported. The difference is night and day.</div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <video class="patient-video" controls>
+                                            <source src="images/Anne_ Dental Implants.mp4" type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
+                                    </div>
+                                    <p class="patient-name"></p>
+                                </div>
+                                <!-- 5 -->
+                                 <div class="swiper-slide">
+                                    <div class="patient-card">
+                                        <div class="overlay">
+                                            <img class="main-img" src="images/f5.png" alt="Patient 1" />
+                                            <img  class="play-button video-play-button" src="images/Frame.svg" alt="Play Video" />
+                                            <button class="arrow-btn " >
+                                                <div class="main-text-overlay">
+                                                    <img class="svg-video-name" src="images/.png" alt="">
+                                                    <!-- <div class="title-video">“Raheela</div> -->
+                                                    <div class="name-desc-video">I was nervous about moving after being with another agency for years, but from day one, Thrive made me feel seen and supported. The difference is night and day.</div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <video class="patient-video" controls>
+                                            <source src="images/Anne_ Dental Implants.mp4" type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
+                                    </div>
+                                    <p class="patient-name"></p>
+                                </div>
+
+
+                               
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+               
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function debounce(func, wait) {
+                let timeout;
+                return function (...args) {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => func.apply(this, args), wait);
+                };
+            }
+
+            function getAutoplayConfig() {
+                return window.innerWidth >= 768
+                    ? {
+                        delay: 2500,
+                        disableOnInteraction: false,
+                    }
+                    : false;
+            }
+            var swiper = new Swiper(".happyPatientSwiper", {
+                slidesPerView: 4,
+                spaceBetween: 16,
+                loop: true,
+                
+                autoplay: getAutoplayConfig(),
+                speed: 1000,
+                navigation: {
+                    nextEl: ".next-btnn-third",
+                    prevEl: ".prev-btnn-third",
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                breakpoints: {
+                    0: {
+                        centeredSlides:true,
+                        slidesPerView: 1.1,
+                        spaceBetween: 8,
+                    },
+                    768: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    1024: {
+                        slidesPerView: 3,
+                        spaceBetween: 16,
+                    },
+                },
+            });
+            window.addEventListener("resize", debounce(function () {
+                const autoplayConfig = getAutoplayConfig();
+                if (autoplayConfig) {
+                    swiper.params.autoplay = autoplayConfig;
+                    if (!swiper.el.matches(":hover")) {
+                        swiper.autoplay.start();
+                    }
+                } else {
+                    swiper.autoplay.stop();
+                    swiper.params.autoplay = false;
+                }
+                swiper.update();
+            }, 200));
+
+            const swiperElement = document.querySelector(".happyPatientSwiper");
+            swiperElement.addEventListener("mouseover", function () {
+                if (window.innerWidth >= 768) {
+                    swiper.autoplay.stop();
+                }
+            });
+            swiperElement.addEventListener("mouseleave", function () {
+                if (window.innerWidth >= 768) {
+                    swiper.autoplay.start();
+                }
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const videos = document.querySelectorAll(".patient-video");
+            const overlays = document.querySelectorAll(".overlay");
+            const playButtons = document.querySelectorAll(".play-button");
+
+            let currentPlayingVideo = null;
+
+            playButtons.forEach((playButton, index) => {
+                playButton.addEventListener("click", function () {
+                    console.log("Play button clicked for video index:", index);
+                    if (currentPlayingVideo && currentPlayingVideo !== videos[index]) {
+                        console.log("Stopping previous video");
+                        currentPlayingVideo.pause();
+                        currentPlayingVideo.currentTime = 0;
+                        currentPlayingVideo.parentElement.querySelector(".overlay").style.display = "flex";
+                    }
+                    if (!videos[index]) {
+                        console.error("Video element not found for index:", index);
+                        return;
+                    }
+                    overlays[index].style.display = "none";
+                    videos[index].muted = false;
+                    videos[index].focus();
+                    setTimeout(() => {
+                        videos[index].play()
+                            .then(() => console.log("Video is playing"))
+                            .catch((error) => console.warn("Playback error:", error));
+                    }, 100);
+                    currentPlayingVideo = videos[index];
+                });
+            });
+        });
+    </script>
+
+
+    <!-- faq section Started -->
+
+    <section class="faq">
+    <div class="page-width">
+<div class="main-l-r">
+  <div class="left">
+  <div class="main-img">
+    <img src="images/image.svg" alt="" class="img1">
+    <img src="images/About.svg" alt="" class="img2">
+  </div>
+  </div>
+  <!-- rigt started -->
+<div class="right">
+  <div class="title">Frequently Asked Questions</div>
+<div class="heading">Questions about fostering?</div>
+
+ <div class="accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(0)">
+                        <span class="accordion-title">Do I need previous experience with children?</span>
+                        <div class="arrow-down">
+                            <img src="images/Vector2.svg" alt="arrow">
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Composite bonding is a cosmetic dental procedure that uses tooth-colored resin material
+                            to improve
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(1)">
+                        <span class="accordion-title">Do I need to own my home?</span>
+                        <div class="arrow-down">
+                            <img src="images/Vector2.svg" alt="arrow">
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            The cost of composite bonding varies depending on the extent of treatment needed,
+                            location, and
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(2)">
+                        <span class="accordion-title">How long does the application process take?</span>
+                        <div class="arrow-down">
+                            <img src="images/Vector2.svg" alt="arrow">
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Composite bonding typically lasts 3-10 years with proper care. The longevity depends on
+                            factors like
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(3)">
+                        <span class="accordion-title">Can I choose the type of fostering I do?</span>
+                        <div class="arrow-down">
+                            <img src="images/Vector2.svg" alt="arrow">
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Composite bonding typically lasts 3-10 years with proper care. The longevity depends on
+                            factors like
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(4)">
+                        <span class="accordion-title">Will I get paid?</span>
+                        <div class="arrow-down">
+                            <img src="images/Vector2.svg" alt="arrow">
+                        </div>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="accordion-text">
+                            Composite bonding typically lasts 3-10 years with proper care. The longevity depends on
+                            factors like
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+                                   <a class="btn-find-out" href="">Join Our Family of Carers</a>
+
+              
+
+   
+
+
+
+
+</div>
+
+</div>
+
+    </div>
+  </section>
+
+   <script>
+        let activeIndex = null;
+
+function toggleAccordion(index) {
+    const content = document.querySelectorAll('.accordion-content')[index];
+    const arrow = document.querySelectorAll('.arrow-down')[index];
+    const item = document.querySelectorAll('.accordion-item')[index];
+
+    // Close previously opened accordion if it's different from the current one
+    if (activeIndex !== null && activeIndex !== index) {
+        const prevContent = document.querySelectorAll('.accordion-content')[activeIndex];
+        const prevArrow = document.querySelectorAll('.arrow-down')[activeIndex];
+        const prevItem = document.querySelectorAll('.accordion-item')[activeIndex];
+
+        prevContent.classList.remove('active');
+        prevArrow.classList.remove('rotate');
+        prevItem.classList.remove('activ');
+    }
+
+    // Toggle the clicked accordion
+    if (activeIndex === index) {
+        content.classList.remove('active');
+        arrow.classList.remove('rotate');
+        item.classList.remove('activ');  // Remove the active background
+        activeIndex = null;
+    } else {
+        content.classList.add('active');
+        arrow.classList.add('rotate');
+        item.classList.add('activ');  // Set the active background color
+        activeIndex = index;
+    }
+}
+
+    </script>
+
+
+    <!-- thinking section vedio  -->
+<section class="thingking">
+  <div class="page-width">
+
+
+<div class="container">
+        <div class="content">
+            <div class="subtitle">Transferring to us</div>
+            <div class="title">Thinking About Transferring as a Foster Carer?
+            </div>
+            <div class="main-desc">
+            <div class="des">If you're already a foster carer and something doesn't feel quite right with your current agency or local authority, you're not alone. Many experienced carers find themselves wanting more support, better communication or simply a team that understands their journey.
+            </div>
+              <div class="des2">
+                
+
+At Thrive Foster Care, we work closely with carers who want to transfer and make the process as smooth and straightforward as possible. You won’t be doing it on your own. We’ll guide you every step of the way.
+</div>
+<a class="btn-find-out" href="">Join Our Family of Carers</a>
+</div>
+
+        </div>
+        <div class="main-image">
+          <img class="r-img" src="images/mission-style1-img-1.jpeg.svg" alt="">
+        </div>
+    </div>
+      </div>
+</section>
+
+      <!-- Contact us section Started -->
+
+      <section class="contact">
+        <div class="page-width">
+        <div class="main-l-r">
+          <div class="left">
+            <div class="title">Contact Us</div>
+
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Call us at:</div>
+                <div class="num">01282 222060</div>
+              </div>
+            </div>
+
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Email:</div>
+                <div class="num">crsccrc@gmai.com</div>
+              </div>
+            </div>
+
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Address</div>
+                <div class="num">Guardian House, Capricorn Park,
+                      Blakewater Road, Blackburn BB1 5QR</div>
+                     <div class="main-2">
+                      <img src="images/blue-box.svg" alt="">
+                      <div class="text-2">Open in Google Maps</div>
+                     </div>
+
+              </div>
+            </div>
+
+          </div>
+          <!-- right -->
+           <div class="right">
+             <div class="container">
+        <div class="header">Let's Talk</div>
+        <div class="subheader">Have questions? No pressure – just get in touch and we'll guide you.</div>
+        <div class="input-group">
+            <input type="text" placeholder="Enter Your Full Name">
+            <input type="email" placeholder="Enter Your Email">
+        </div>
+        <div class="input-group">  
+            <input type="tel" placeholder="Enter Your Phone Number">
+            <input type="text" placeholder="Enter Your Post Code">
+        </div>
+        <div class="radio-group">
+    <div class="inp-main">
+<input type="text" placeholder="Do you have a spare bedroom to foster?" />
+
+    </div>
+    <div class="main-radio-icon">
+      <div class="radio1">
+        <input type="radio" name="foster" value="yes"> Yes
+      </div>
+      <div class="radio2">
+        <input type="radio" name="foster" value="no" checked> No
+      </div>
+    </div>
+  </div>
+        <textarea class="message-box" rows="4" placeholder="Message"></textarea>
+                               <a class="btn-find-out" href="">Join Our Family of Carers</a>
+
+    </div>
+
+           </div>
+        </div>
+        </div>
+      </section>
+
+
+    <!-- footer section Started -->
+
+
+    <section cl
+    
+    ass="footer">
+      <div class="page-width">
+        <div class="main-top">
+          <div class="title">Be the Start of Their Story</div>
+          <div class="main-t-img">
+            <input class="text" placeholder="Enter Email Address"></input>
+            <div class="t-img">
+            <img class="twiter-img" src="images/twitter.svg" alt="">
+            </div>
+          </div>
+          
+        </div>
+        <div class="main-l-r">
+          <div class="left">
+            
+           <div class="logo">
+              <img class="logo-img" src="images/logo.svg" alt="Logo" />
+            </div>
+           
+            <div class="description">
+             A small, independent agency with a big heart — supporting children and carers every step of the way.
+            </div>
+            
+                                    <a class="btn-find-out" href="">Join Our Family of Carers</a>
+
+          </div>
+          <div class="right">
+            <!-- <div class="list-head-main">
+                    <div class="list-head">Quick Links </div>
+                    <div class="list-head">Get Involved</div>
+                </div>
+                <div class="line-main">
+                  <div class="line"></div>
+                  <div class="line"></div>
+                </div> -->
+                <div class="list-start">
+                  <div class="container">
+                    <div class="main-a-list1">
+                                        <div class="list-head">Quick Links </div>
+                                          <div class="line"></div>
+                                                            
+<div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div>  
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+</div>
+<div class="main-a-list2">
+                                                          <div class="list-head">Get Involved</div>
+                                                          <div class="line"></div>
+                                                          
+
+                  
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           <div class="main-img-li">
+             <img class="li-img" src="images/o-arow.svg" alt="">
+             <a class="list-item">Smile Assessment</a>
+           </div> 
+           </div>
+
+        
+                  </div>
+                </div>
+          </div>
+        </div>
+        <div class="copyright">Copyright © 2025 Thrive Foster Care. All rights reserved.</div>
+      </div>
+    </section>
+
+
+
+
+
+
+    
+  </body>
+</html>

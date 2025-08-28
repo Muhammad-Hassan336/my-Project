@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inner-page-1</title>
+    <link rel="stylesheet" href="one.css">
+</head>
+<body>
+    <section class="who-we-are">
+        <div class="page-width">
+            <div class="main">
+                <div class="sub-title">Who We Are</div>
+                <div class="title">Who We Are</div>
+                <div class="des">At Thrive Foster Care, we’re on a mission to build brighter futures—one child, one family at a time.</div>
+            </div>
+
+        </div>
+    </section>
+    
+    <!-- the reasosn -->
+
+      <section class="the-reason">
+        <div class="page-width">
+            <div class="main-wrapper-the-reason">
+                <div class="left-sideimages">
+                    <img class="bg-image-yellow" src="images/Group 14526.svg" alt="">
+                 
+                </div>
+              
+
+                  
+            
+                 <div class="right-text-block">
+                    <div class="subtitle">About Thrive Foster Care</div>
+                    <div class="title">Our Story</div>
+                    <div class="description">Founded in 2023, Thrive Foster Care began with a simple vision: to ensure every child has the chance to thrive in a secure and supportive family environment. Built on compassion, integrity, and excellence, we’ve grown into a trusted agency with a strong reputation for personalised support and meaningful relationships</div>
+                    <div class="main-block-tick-text">
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Over 21 years old</div>
+                        </div>
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Have a spare room</div>
+                        </div>
+                        <div class="block-tick-text">
+                            <img class="tick-svg" src="images/Symbol.svg" alt="">
+                            <div class="text-block">Legal right to live and work in the UK</div>
+                        </div>
+                       
+                    </div>
+                    <a class="btn-find-out" href="">Join Our Family of Carers</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <!-- stories swiper section Started -->
+
+     <section class="patient-reviews-new">
+        <div class="page-width">
+            <div class="reviews-container">
+                <div class="title">Our Volunteer</div>
+                <div class="main-heading">Meet The Team
+                </div>
+
+                <div class="button-position-third">
+                    <div class="reviews-slider">
+                        <div class="swiper hhappyPatientSwiper">
+                            <div class="swiper-wrapper">
+                                 <div class="swiper-slide">
+                                    <div class="main-img">
+                                        <img class="slide-img" src="images/Team2.svg" alt="">
+                                    </div>
+                                     <div class="main-p-n">
+                                        <div class="name">Amy</div>
+                                        <div class="postion">Senior Supervising Social Worker</div>
+                                    </div>
+                                </div>
+                                <!-- 2 -->
+                                 <div class="swiper-slide">
+                                    <div class="main-img">
+                                        <img class="slide-img" src="images/Team2.svg" alt="">
+                                    </div>
+                                     <div class="main-p-n">
+                                        <div class="name">Amy</div>
+                                        <div class="postion">Senior Supervising Social Worker</div>
+                                    </div>
+                                </div>
+                                <!-- 3 -->
+                                 <div class="swiper-slide">
+                                    <div class="main-img">
+                                        <img class="slide-img" src="images/Team2.svg" alt="">
+                                    </div>
+                                     <div class="main-p-n">
+                                        <div class="name">Amy</div>
+                                        <div class="postion">Senior Supervising Social Worker</div>
+                                    </div>
+                                </div>
+                                <!-- 4 -->
+                                <div class="swiper-slide">
+                                    <div class="main-img">
+                                        <img class="slide-img" src="images/Team2.svg" alt="">
+                                    </div>
+                                     <div class="main-p-n">
+                                        <div class="name">Amy</div>
+                                        <div class="postion">Senior Supervising Social Worker</div>
+                                    </div>
+                                </div>
+                                <!-- 5 -->
+                                 <div class="swiper-slide">
+                                    <div class="main-img">
+                                        <img class="slide-img" src="images/Team2.svg" alt="">
+                                    </div>
+                                    <div class="main-p-n">
+                                        <div class="name">Amy</div>
+                                        <div class="postion">Senior Supervising Social Worker</div>
+                                    </div>
+                                </div>
+
+
+                               
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    </div>
+                </div>
+               
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function debounce(func, wait) {
+                let timeout;
+                return function (...args) {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => func.apply(this, args), wait);
+                };
+            }
+
+            function getAutoplayConfig() {
+                return window.innerWidth >= 768
+                    ? {
+                        delay: 2500,
+                        disableOnInteraction: false,
+                    }
+                    : false;
+            }
+            var swiper = new Swiper(".hhappyPatientSwiper", {
+                slidesPerView: 4,
+                spaceBetween: 16,
+                loop: true,
+                
+                autoplay: getAutoplayConfig(),
+                speed: 1000,
+                navigation: {
+                    nextEl: ".next-btnn-third",
+                    prevEl: ".prev-btnn-third",
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                breakpoints: {
+                    0: {
+                        // centeredSlides:true,
+                        slidesPerView: 1.2,
+                        spaceBetween: 13,
+                    },
+                    768: {
+                        slidesPerView: 1.2,
+                        spaceBetween: 20,
+                    },
+                    1024: {
+                        slidesPerView: 3.2,
+                        spaceBetween: 30,
+                    },
+                },
+            });
+            window.addEventListener("resize", debounce(function () {
+                const autoplayConfig = getAutoplayConfig();
+                if (autoplayConfig) {
+                    swiper.params.autoplay = autoplayConfig;
+                    if (!swiper.el.matches(":hover")) {
+                        swiper.autoplay.start();
+                    }
+                } else {
+                    swiper.autoplay.stop();
+                    swiper.params.autoplay = false;
+                }
+                swiper.update();
+            }, 200));
+
+            const swiperElement = document.querySelector(".happyPatientSwiper");
+            swiperElement.addEventListener("mouseover", function () {
+                if (window.innerWidth >= 768) {
+                    swiper.autoplay.stop();
+                }
+            });
+            swiperElement.addEventListener("mouseleave", function () {
+                if (window.innerWidth >= 768) {
+                    swiper.autoplay.start();
+                }
+            });
+        });
+    </script>
+    
+
+    <!-- why chose us section Started -->
+    
+    <section class="why-chose-us">
+        <div class="page-width">
+            <div class="main-sec">
+                <div class="title">Why Choose Us?</div>
+                <div class="heading">Do foster parents get paid?</div>
+                <div class="des">Foster parents receive a fostering allowance for their hard work in providing love, care and a safe home for children in need of support. Here at Trive, we offer generous tax-free fostering payments which support your family to thrive.  </div>
+                
+            </div>
+            <a class="btn-find-out" href="">Join Our Family of Carers</a>
+
+        </div>
+    </section>
+
+    
+    <!-- why perfect change section Started -->
+
+    <section class="perfect-change">
+        <div class="page-width">
+            <div class="main-t-b">
+            <div class="title">You don’t need to be perfect to change a life  just present, loving, and willing.</div>
+                        <a class="btn-find-out" href="">Join Our Family of Carers</a>
+        </div>
+        </div>
+    </section>
+
+      <!-- map section Started -->
+
+      <section class="map">
+        <div class="page-width">
+        <div class="main-l-r">
+          <div class="left">
+            <div class="main-t-d">
+            <div class="title">Contact Info</div>
+            <div class="des">Have questions? No pressure — just get in touch and we’ll guide you.</div>
+                  </div>
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Call us at:</div>
+                <div class="num">01282 222060</div>
+              </div>
+            </div>
+
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Email:</div>
+                <div class="num">crsccrc@gmai.com</div>
+              </div>
+            </div>
+
+            <div class="main-img-head">
+              <div class="img-mai">
+
+                <img src="images/Frame 3.svg" alt="">
+              </div>
+              <div class="num-text">
+                <div class="text">Address</div>
+                <div class="num">Guardian House, Capricorn Park,
+                      Blakewater Road, Blackburn BB1 5QR</div>
+                     <div class="main-2">
+                      <img src="images/blue-box.svg" alt="">
+                      <div class="text-2">Open in Google Maps</div>
+                     </div>
+
+              </div>
+            </div>
+
+          </div>
+          <!-- right -->
+           <div class="right">
+             <div class="container">
+                <img class="map-img" src="images/image 19.svg" alt="">
+        
+
+    </div>
+
+           </div>
+        </div>
+        </div>
+      </section>
+
+
+        <!-- Contact us section Started -->
+
+      <section class="Get-contact-us">
+        <div class="page-width">
+        <div class="main-l-r">
+          <div class="left">
+           <img class="fam-img" src="images/Rectangle 37.svg" alt="">
+
+          </div>
+          <!-- right -->
+           <div class="right">
+             <div class="container">
+        <div class="header">Get in touch and start your fostering journey now</div>
+        <div class="subheader">Have questions? No pressure – just get in touch and we'll guide you.</div>
+        <div class="input-group">
+            <input type="text" placeholder="Enter Your Full Name">
+            <input type="email" placeholder="Enter Your Email">
+        </div>
+        <div class="input-group">  
+            <input type="tel" placeholder="Enter Your Phone Number">
+            <input type="text" placeholder="Enter Your Post Code">
+        </div>
+        <div class="radio-group">
+    <div class="inp-main">
+      <input type="text" placeholder="Do you have a spare bedroom to foster?">
+    </div>
+    <div class="main-radio-icon">
+      <div class="radio1">
+        <input type="radio" name="foster" value="yes"> Yes
+      </div>
+      <div class="radio2">
+        <input type="radio" name="foster" value="no" checked> No
+      </div>
+    </div>
+  </div>
+        <textarea class="message-box" rows="4" placeholder="Message"></textarea>
+                               <a class="btn-find-out" href="">Submit</a>
+
+    </div>
+
+           </div>
+        </div>
+        </div>
+      </section>
+
+
+        <!-- types-of-fooster -->
+    <section class="types-of-fooster">
+        <div class="page-width">
+            <div class="main-wrapper-types-fooster">
+                <div class="title">Essential Support, Every Step of the Way</div>
+                <div class="main-blocks-both-rows">
+                    <div class="main-block-types">
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Emergency Placements</div>
+                            <div class="block-desc">When a child or young person needs urgent care due to unforeseen
+                                circumstances or a crisis, we respond quickly with emergency foster placements. These
+                                are arranged at short notice—often the same day—to provide immediate safety, security,
+                                and reassurance during difficult times.</div>
+                        </div>
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Short-Term Placements</div>
+                            <div class="block-desc">Short-term placements are designed to offer stability while a
+                                longer-term plan is made. They can last from a few days to several weeks or months,
+                                depending on the child’s needs. Our focus is on creating a caring and consistent
+                                environment that supports the child’s wellbeing during times of transition.</div>
+                        </div>
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Long-Term Placements</div>
+                            <div class="block-desc">For children and young people who are unable to return to their
+                                birth families, long-term placements offer a stable and continuous home. These
+                                arrangements often last until the young person reaches adulthood, allowing them to grow
+                                and thrive in a safe, supportive family setting.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-block-types">
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Complex Needs Fostering Placements</div>
+                            <div class="block-desc">We offer Complex Needs Fostering Placements for children and young
+                                people who require a higher level of care, support, and understanding due to their
+                                unique circumstances. These placements are designed for those who may have experienced
+                                significant trauma, have diagnosed disabilities, mental health.</div>
+                        </div>
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Sibling Group Placements</div>
+                            <div class="block-desc">Whenever possible, we aim to keep brothers and sisters together.
+                                Sibling group placements help children maintain strong family bonds and a sense of
+                                familiarity, which can be crucial for their emotional wellbeing and stability.</div>
+                        </div>
+                        <div class="block-types">
+                            <img src="images/image (20).svg" alt="" class="block-svg">
+                            <div class="block-title">Unaccompanied asylum Seeking Children</div>
+                            <div class="block-desc">We provide dedicated placements for children and young people who
+                                arrive in the UK without a parent or guardian. Our carers and staff are trained to offer
+                                a warm welcome, emotional support, and practical help as these vulnerable young people
+                                navigate the asylum process and adjust to life in a new country.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ <!-- trusted-fooster-care -->
+    <section class="trusted-fooster-care">
+        <div class="page-width">
+            <div class="main-wrapper-trusted-fooster">
+                <div class="left-block">
+                    <img class="block-svg" src="images/image (21).svg" alt="">
+                    <div class="block-title">Respite Placements</div>
+                    <div class="block-desc">Respite placements offer planned, temporary breaks for foster families or
+                        birth families. These placements support the wellbeing of both the child and the caregivers,
+                        helping to maintain placement stability and prevent breakdowns, while offering children the
+                        opportunity to experience new environments and relationships.</div>
+                </div>
+                <div class="right-block-bg">
+                    <div class="main-trusted-svg">
+                        <img class="trusted-svg" src="images/Exclusive.svg" alt="">
+                        <div class="trusted-title">Trusted
+                            Foster Care</div>
+                    </div>
+                    <div class="main-upto-text">
+                        <div class="title-upto"> <span class="title-upto-bold">Upto £25,000/</span>per child
+                            Annual Allowance!</div>
+                        <div class="desc-tern-to">Turn love into a lifelong impact</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+     <!-- steps-fooster -->
+    <section class="steps-fooster">
+        <div class="page-width">
+            <div class="main-wrapper-steps-fooster">
+                <div class="title">Steps to become a foster carer</div>
+                <div class="description">The fostering process may not be as difficult as you think. We’ll aim to
+                    complete your fostering assessment within 4-6 months – However, we’ll always move at a pace that’s
+                    right for you.</div>
+                <div class="main-block-steps">
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">The first step is to enquire online and speak to our team about
+                            fostering a child.</div>
+                    </div>
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">We’ll visit you at home and go through the process in detail, answering
+                            any question along the way. We will also have a look around your home.</div>
+                    </div>
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">When you’re ready to take the next step in your fostering journey,
+                            you’ll complete an application form.</div>
+                    </div>
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">You will be allocated a social worker to do your fostering assessment,
+                            we will carry out background checks and you will attend a 2 days skills to foster training
+                            course delivered by us.</div>
+                    </div>
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">This is the final step where your assessment will be reviewed by an
+                            independent fostering panel.</div>
+                    </div>
+                    <div class="block-step">
+                        <img class="block-svg" src="images/block-step.svg" alt="">
+                        <div class="block-title">Talk to us about fostering</div>
+                        <div class="block-desc">Our dedicated referrals team will get to know you and expertly match you
+                            with your first child or sibling group.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+     <!-- google-reviews -->
+    <section class="google-reviews">
+        <div class="page-width">
+            <div class="main-wrapper-google-reviews">
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+                <div class="block-google">
+                    <div class="main-svg-text">
+                        <div class="main-svg-name">
+                            <img class="person-svg" src="images/Ellipse 1.svg" alt="">
+                            <div class="main-name-field">
+                                <div class="name-text">Kyle Roberts</div>
+                                <div class="field-text">Foster Care</div>
+                            </div>
+                        </div>
+                        <img class="google-svg" src="images/Frame 8.svg" alt="">
+                    </div>
+                    <div class="block-desc">Caring for a sibling group of three can be both a challenging and rewarding
+                        experience. The dynamic of looking after multiple children often means juggling diverse
+                        personalities and needs, which can be demanding but also incredibly fulfilling. </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
